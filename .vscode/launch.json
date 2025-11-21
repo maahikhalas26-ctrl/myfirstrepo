@@ -1,0 +1,18 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run hello.c",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/hello",
+      "args": [],
+      "stopAtEntry": false,
+      "cwd": "${workspaceFolder}",
+      "environment": [],
+      "externalConsole": true,
+      "MIMode": "lldb",
+      "preLaunchTask": "build hello.c"
+    }
+  ]
+}
